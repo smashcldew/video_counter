@@ -1,5 +1,7 @@
 # video-counter
 
+Version / 目前版本：**v0.2.0**
+
 A desktop browser extension that counts how many short videos you watch each day (YouTube Shorts, YouTube videos, Instagram Reels) and how much time they eat.
 
 一個桌機瀏覽器擴充功能，統計你每天看了幾支 YouTube Shorts、YouTube 影片和 Instagram Reels，以及花了多少時間。
